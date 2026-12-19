@@ -13,7 +13,7 @@
     "time": 567,
     "timeDay": 594,
     "timeWeek": 560,
-    "timeMonth": 563,
+    "timeMonth": 559,
     "timeYear": 567,
     "dailyMinutesDown": {
       "2026-10-27": 268,
@@ -27,21 +27,22 @@
     "icon": "https://icons.duckduckgo.com/ip3/status2.h3z.jp.ico",
     "slug": "h3zjp-server-status-backup",
     "status": "down",
-    "uptime": "98.57%",
-    "uptimeDay": "100.00%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "99.04%",
-    "uptimeYear": "98.57%",
+    "uptime": "98.43%",
+    "uptimeDay": "91.88%",
+    "uptimeWeek": "98.84%",
+    "uptimeMonth": "98.77%",
+    "uptimeYear": "98.43%",
     "time": 518,
     "timeDay": 356,
     "timeWeek": 503,
-    "timeMonth": 514,
+    "timeMonth": 515,
     "timeYear": 518,
     "dailyMinutesDown": {
       "2026-10-27": 499,
       "2026-10-26": 157,
       "2026-11-18": 94,
-      "2026-12-06": 421
+      "2026-12-06": 421,
+      "2026-12-19": 117
     }
   }
 ]
